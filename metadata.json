@@ -1,0 +1,6 @@
+{
+  "name": "مارکت‌پلاس — فروشگاه آنلاین و پلتفرم آموزش",
+  "description": "فروشگاه آنلاین تخصصی کالاهای دیجیتال، خانگی و پلتفرم آموزش مهارت‌های کاربردی همراه با پنل کاربری، تسویه‌حساب کامل و پنل مدیریت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

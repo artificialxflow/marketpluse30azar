@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  /* Exact Stitch Design System Color Palette */
+  --color-primary: #962319;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #B83B2E;
+  --color-on-primary-container: #FFDFDA;
+  --color-secondary: #A43C25;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FE7D61;
+  --color-on-secondary-container: #3D0600;
+  --color-tertiary: #005A51;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #0F746A;
+  --color-on-tertiary-container: #A1F6E9;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #410002;
+  --color-success: #006C4A;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #85F8C4;
+  --color-on-success-container: #002114;
+  --color-warning: #904D00;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFDCC3;
+  --color-on-warning-container: #2F1500;
+  --color-info: #006398;
+  --color-on-info: #FFFFFF;
+  --color-info-container: #CCE5FF;
+  --color-on-info-container: #001D31;
+  --color-background: #FFF8F7;
+  --color-on-background: #251917;
+  --color-surface: #FFF8F7;
+  --color-surface-dim: #ECD5D2;
+  --color-surface-bright: #FFFFFF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #FFF0EE;
+  --color-surface-container: #FFE9E6;
+  --color-surface-container-high: #FAE3E0;
+  --color-surface-container-highest: #F4DDDB;
+  --color-on-surface: #251917;
+  --color-surface-variant: #FDDBD6;
+  --color-on-surface-variant: #58413E;
+  --color-outline: #8C716D;
+  --color-outline-variant: #E0BFBA;
+  --color-inverse-surface: #3B2D2B;
+  --color-inverse-on-surface: #FFEDEA;
+  --color-inverse-primary: #FFB4A9;
+
+  /* Fonts */
+  --font-display: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --font-headline: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --font-title: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --font-body: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --font-label: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Border Radii */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* Motion */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Smooth subtle scrollbar for horizontal nav/tables */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
